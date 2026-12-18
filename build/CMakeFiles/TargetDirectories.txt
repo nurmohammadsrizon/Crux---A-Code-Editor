@@ -1,0 +1,5 @@
+/home/aizen/Desktop/C++/crux/build/CMakeFiles/crux_window.dir
+/home/aizen/Desktop/C++/crux/build/CMakeFiles/edit_cache.dir
+/home/aizen/Desktop/C++/crux/build/CMakeFiles/rebuild_cache.dir
+/home/aizen/Desktop/C++/crux/build/CMakeFiles/crux_window_autogen_timestamp_deps.dir
+/home/aizen/Desktop/C++/crux/build/CMakeFiles/crux_window_autogen.dir
